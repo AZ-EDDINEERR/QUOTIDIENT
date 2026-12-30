@@ -4,6 +4,7 @@ import { ArrowRight, Check } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
+import { PwaInstallButton } from "@/components/pwa-install-button";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 
 export function LoginForm() {
@@ -63,6 +64,7 @@ export function LoginForm() {
       <p className="eyebrow">VOTRE ESPACE DE GESTION</p>
       <h1>Bon retour parmi nous</h1>
       <p className="auth-subtitle">Connectez-vous pour retrouver votre espace Quotidien.</p>
+      <div className="auth-install"><PwaInstallButton /></div>
       {localDemo ? <div className="auth-alert local-demo-credentials">
         <strong>Mode de test local (données enregistrées sur ce PC)</strong>
         <span>Admin : admin@quotidien.test · AdminDemo2026!</span>
