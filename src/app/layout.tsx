@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -16,6 +16,21 @@ export const metadata: Metadata = {
   title: "Quotidien — votre espace de gestion",
   description:
     "Gérez votre argent, vos factures, votre planning et vos rendez-vous au même endroit.",
+  applicationName: "Quotidien",
+  appleWebApp: {
+    capable: true,
+    title: "Quotidien",
+    statusBarStyle: "default",
+  },
+  icons: {
+    apple: "/icons/quotidien-180.png",
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#214f40",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

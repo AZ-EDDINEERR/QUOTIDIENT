@@ -27,6 +27,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { useUserProfile } from "@/components/auth-provider";
 import { ProfileAvatar } from "@/components/profile-avatar";
+import { PwaInstallButton } from "@/components/pwa-install-button";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 
 type Section = "dashboard" | "argent" | "factures" | "planning" | "temps" | "rendez-vous";
@@ -486,6 +487,7 @@ export function Workspace({ section }: { section: Section }) {
         <header className="topbar">
           <div className="breadcrumbs">Mon espace <span aria-hidden="true">/</span> <strong>{links.find((item) => item.id === section)?.label}</strong></div>
           <div className="top-actions">
+            <PwaInstallButton />
             <Link href="/mon-profil" className="icon-button" aria-label="Mon profil"><UserRound size={16} /></Link>
           </div>
         </header>

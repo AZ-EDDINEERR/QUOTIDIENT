@@ -1,0 +1,33 @@
+{
+  "name": "quotidien-desktop",
+  "version": "0.1.0",
+  "description": "Version Windows de Quotidien",
+  "author": "AZ-EDDINEERR",
+  "private": true,
+  "main": "main.mjs",
+  "build": {
+    "appId": "ma.quotidien.app",
+    "productName": "Quotidien",
+    "electronVersion": "45.8.2",
+    "asar": true,
+    "directories": {
+      "output": "../release"
+    },
+    "files": [
+      "main.mjs",
+      "offline.html",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "quotidien.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Quotidien"
+    }
+  }
+}

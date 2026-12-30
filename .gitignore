@@ -19,6 +19,8 @@
 
 # production
 /build
+/release/
+/desktop/node_modules/
 
 # misc
 .DS_Store
