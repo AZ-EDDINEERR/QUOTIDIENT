@@ -76,7 +76,10 @@ export function LoginForm() {
         <label className="form-field"><span>Mot de passe</span><input name="password" type="password" autoComplete="current-password" placeholder="Votre mot de passe" required disabled={(!configured && !localDemo) || busy} /></label>
         <button className="primary-button auth-submit" type="submit" disabled={(!configured && !localDemo) || busy}>{busy ? "Connexion…" : "Se connecter"} <ArrowRight size={16} /></button>
       </form>
-      <p className="auth-footnote">Votre compte est créé par l’administrateur de votre espace.</p>
+      <p className="auth-footnote">
+        Votre compte est créé par l’administrateur de votre espace.
+        <span className="auth-credit">DEVELOPED BY AZ-EDDINE ERRAHMAOUI</span>
+      </p>
     </section>
   </main>;
 }
